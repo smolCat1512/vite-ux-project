@@ -6,7 +6,6 @@ import CaseStudyNFCCLegacy from "./pages/CaseStudies/nfcc_legacy";
 import ProjectSummary from "./pages/CaseStudies/ProjectSummary";
 import CaseStudyPage from "./pages/CaseStudies/CaseStudyPage";
 import CV from "./assets/cv";
-import PresalesCV from "./assets/presales-cv";
 import PasswordGate from "./components/PasswordGate";
 
 function App() {
@@ -46,14 +45,6 @@ function App() {
         element={
           <PasswordGate>
             <CV />
-          </PasswordGate>
-        }
-      />
-      <Route
-        path="/presales-cv"
-        element={
-          <PasswordGate>
-            <PresalesCV />
           </PasswordGate>
         }
       />
