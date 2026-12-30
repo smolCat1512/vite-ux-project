@@ -10,28 +10,45 @@ export default function CV() {
       {/* Print styles */}
       <style>{`
         @media print {
-          body { margin: 0; }
-          .no-print { display: none !important; }
-
           @page {
-            size: A4;
+            size: A4 portrait;
             margin: 0;
           }
 
           html {
-            zoom: 0.7;
+            font-size: 70%;}
+
+          html, body {
+            margin: 0 !important;
+            padding: 0 !important;
+            width: 210mm !important;
+            height: 296mm !important;
+            overflow: hidden !important;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+          }
+
+          .no-print {
+            display: none !important;
           }
 
           .cv-wrapper {
             padding: 0 !important;
+            margin: 0 !important;
             background: white !important;
             min-height: unset !important;
+            height: 296mm !important;
+            width: 210mm !important;
+            overflow: hidden !important;
           }
 
           .cv-card {
             box-shadow: none !important;
-            max-width: 100% !important;
-            width: 100%;
+            border: none !important;
+            max-width: none !important;
+            width: 210mm !important;
+            padding: 12mm 15mm !important;
+            box-sizing: border-box !important;
           }
         }
       `}</style>
